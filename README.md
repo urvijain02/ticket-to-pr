@@ -1,6 +1,6 @@
 # 📊 Claude Autopilot — Traffic & Adoption Dashboard
 
-*Last updated: 2026-12-01 15:57 UTC*
+*Last updated: 2026-12-02 21:35 UTC*
 
 This branch (`traffic-data`) permanently archives repository telemetry, overcoming GitHub's 14-day rolling window deletion policy. All time-series data is persisted exclusively to this orphan branch, keeping `main` 100% clean.
 
@@ -30,8 +30,8 @@ flowchart LR
 | :--- | :--- |
 | **Total Page Views** | 119 |
 | **Cumulative Daily Uniques** | 18 |
-| **Total Git Clones** | 517 |
-| **Unique Git Cloners** | 322 |
+| **Total Git Clones** | 533 |
+| **Unique Git Cloners** | 332 |
 
 ---
 
@@ -61,9 +61,9 @@ flowchart LR
 | :--- | :--- | :--- |
 | **/tree/main** (`/urvijain02/claude-autopilot/tree/main`) | 154 | 14 |
 | **/pulls** (`/urvijain02/claude-autopilot/pulls`) | 108 | 16 |
+| **Overview** (`/urvijain02/ticket-to-pr`) | 74 | 56 |
 | **/actions** (`/urvijain02/claude-autopilot/actions`) | 70 | 14 |
 | **/pull/4** (`/urvijain02/claude-autopilot/pull/4`) | 70 | 14 |
-| **Overview** (`/urvijain02/ticket-to-pr`) | 70 | 52 |
 | **Overview** (`/urvijain02/claude-autopilot`) | 54 | 28 |
 | **/actions/workflows/traffic-archive.yml** (`/urvijain02/claude-autopilot/actions/workflows/traffic-archive.yml`) | 42 | 14 |
 | **/pull/2** (`/urvijain02/claude-autopilot/pull/2`) | 40 | 14 |
