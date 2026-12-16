@@ -1,6 +1,6 @@
 # 📊 Claude Autopilot — Traffic & Adoption Dashboard
 
-*Last updated: 2026-12-15 19:28 UTC*
+*Last updated: 2026-12-16 11:42 UTC*
 
 This branch (`traffic-data`) permanently archives repository telemetry, overcoming GitHub's 14-day rolling window deletion policy. All time-series data is persisted exclusively to this orphan branch, keeping `main` 100% clean.
 
@@ -30,8 +30,8 @@ flowchart LR
 | :--- | :--- |
 | **Total Page Views** | 121 |
 | **Cumulative Daily Uniques** | 20 |
-| **Total Git Clones** | 671 |
-| **Unique Git Cloners** | 425 |
+| **Total Git Clones** | 689 |
+| **Unique Git Cloners** | 438 |
 
 ---
 
@@ -51,8 +51,8 @@ flowchart LR
 
 | Domain | Total Hits | Unique Visitors | % of Total Traffic |
 | :--- | :--- | :--- | :--- |
-| `github.com` | 105 | 55 | 89.7% |
-| `perplexity.ai` | 12 | 12 | 10.3% |
+| `github.com` | 106 | 56 | 89.1% |
+| `perplexity.ai` | 13 | 13 | 10.9% |
 
 ---
 
@@ -61,7 +61,7 @@ flowchart LR
 | Document / Path | Page Views | Unique Readers |
 | :--- | :--- | :--- |
 | **/tree/main** (`/urvijain02/claude-autopilot/tree/main`) | 154 | 14 |
-| **Overview** (`/urvijain02/ticket-to-pr`) | 131 | 113 |
+| **Overview** (`/urvijain02/ticket-to-pr`) | 133 | 115 |
 | **/pulls** (`/urvijain02/claude-autopilot/pulls`) | 108 | 16 |
 | **/actions** (`/urvijain02/claude-autopilot/actions`) | 70 | 14 |
 | **/pull/4** (`/urvijain02/claude-autopilot/pull/4`) | 70 | 14 |
