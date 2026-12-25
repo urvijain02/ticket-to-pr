@@ -1,6 +1,6 @@
 # 📊 Claude Autopilot — Traffic & Adoption Dashboard
 
-*Last updated: 2026-12-24 05:56 UTC*
+*Last updated: 2026-12-25 05:50 UTC*
 
 This branch (`traffic-data`) permanently archives repository telemetry, overcoming GitHub's 14-day rolling window deletion policy. All time-series data is persisted exclusively to this orphan branch, keeping `main` 100% clean.
 
@@ -61,7 +61,7 @@ flowchart LR
 | Document / Path | Page Views | Unique Readers |
 | :--- | :--- | :--- |
 | **/tree/main** (`/urvijain02/claude-autopilot/tree/main`) | 154 | 14 |
-| **Overview** (`/urvijain02/ticket-to-pr`) | 142 | 124 |
+| **Overview** (`/urvijain02/ticket-to-pr`) | 143 | 125 |
 | **/pulls** (`/urvijain02/claude-autopilot/pulls`) | 108 | 16 |
 | **/actions** (`/urvijain02/claude-autopilot/actions`) | 70 | 14 |
 | **/pull/4** (`/urvijain02/claude-autopilot/pull/4`) | 70 | 14 |
